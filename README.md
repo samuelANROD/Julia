@@ -1,6 +1,8 @@
 # Julia — My Programming Studies
 
-\<p align="center">   \<img src="resources/julia.png" width="85" align="right" alt="Julia logo"> \</p>
+<p align="center">
+  <img src="resources/julia.png" width="85" align="right" alt="Julia logo">
+</p>
 
 Welcome to my Julia study repository!
 
