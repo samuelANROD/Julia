@@ -1,0 +1,34 @@
+# Julia compiled files
+*.ji
+*.o
+*.so
+*.dll
+*.dylib
+
+# Julia coverage and profiling files
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Julia cache and temporary files
+*.tmp
+*.bak
+*.swp
+
+# Documentation build output
+docs/build/
+
+# Test coverage output
+coverage/
+
+# Local environment files
+.env
+.env.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
