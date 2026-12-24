@@ -11,5 +11,5 @@ idade = 21              # pode mudar o valor
 x::Int = 10             # tipo fixo -> por exemplo int, string, ...
 const GRAVIDADE = 9.81  # constante -> não pode ser mudado
 
-println("$nome tem $idade anos")
+println("$nome tem $idade anos") # usa $ para colocar a variavel
 println(typeof(altura)) # typeof mostra o tipo da variavel
