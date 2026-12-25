@@ -9,4 +9,4 @@ elseif nota >= 6
     println("aprovado")
 else
     println("reprovado")
-end # todo bloco de if e else fecha com end em julia
+end # todo bloco fecha com end em julia pode ser if_else, while, for ...
